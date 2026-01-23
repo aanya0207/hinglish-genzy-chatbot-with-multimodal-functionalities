@@ -1,0 +1,7 @@
+{
+  "name": "Hinglish Genzy Chatbot",
+  "description": "A feature-rich clone of Gemini, offering text-to-text, image-to-text, text-to-image, and real-time speech-to-speech conversations powered by the Google Gemini API.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
