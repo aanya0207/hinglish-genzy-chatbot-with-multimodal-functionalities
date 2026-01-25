@@ -3,6 +3,15 @@
   "version": "0.0.0",
   "private": true,
   "description": "<div align=\"center\"> <img width=\"1200\" height=\"475\" alt=\"GHBanner\" src=\"https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6\" /> </div>",
+  "keywords": [],
+  "homepage": "https://github.com/aanya0207/hinglish-genzy-chatbot-with-multimodal-functionalities#readme",
+  "bugs": {
+    "url": "https://github.com/aanya0207/hinglish-genzy-chatbot-with-multimodal-functionalities/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/aanya0207/hinglish-genzy-chatbot-with-multimodal-functionalities.git"
+  },
   "license": "ISC",
   "author": "",
   "type": "module",
@@ -13,13 +22,19 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "react-dom": "^19.2.0",
     "@google/genai": "^1.24.0",
+    "cors": "^2.8.6",
+    "dompurify": "^3.3.0",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "node-fetch": "^3.3.2",
     "react": "^19.2.0",
-    "dompurify": "^3.3.0"
+    "react-dom": "^19.2.0"
   },
   "devDependencies": {
     "@types/node": "^22.14.0",
+    "@types/react": "^19.2.9",
+    "@types/react-dom": "^19.2.3",
     "@vitejs/plugin-react": "^5.0.0",
     "typescript": "~5.8.2",
     "vite": "^6.2.0"
